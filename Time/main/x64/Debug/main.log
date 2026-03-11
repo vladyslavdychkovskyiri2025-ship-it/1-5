@@ -1,0 +1,7 @@
+﻿main.obj : error LNK2019: unresolved external symbol "public: unsigned int __cdecl Time::getFirst(void)const " (?getFirst@Time@@QEBAIXZ) referenced in function "void __cdecl runUnitTests(void)" (?runUnitTests@@YAXXZ)
+main.obj : error LNK2019: unresolved external symbol "public: bool __cdecl Time::setSecond(unsigned int)" (?setSecond@Time@@QEAA_NI@Z) referenced in function "void __cdecl runUnitTests(void)" (?runUnitTests@@YAXXZ)
+main.obj : error LNK2019: unresolved external symbol "public: bool __cdecl Time::Init(unsigned int,unsigned int)" (?Init@Time@@QEAA_NII@Z) referenced in function "void __cdecl runUnitTests(void)" (?runUnitTests@@YAXXZ)
+main.obj : error LNK2019: unresolved external symbol "public: void __cdecl Time::Read(void)" (?Read@Time@@QEAAXXZ) referenced in function main
+main.obj : error LNK2019: unresolved external symbol "public: void __cdecl Time::Display(void)const " (?Display@Time@@QEBAXXZ) referenced in function main
+main.obj : error LNK2019: unresolved external symbol "public: unsigned int __cdecl Time::minutes(void)const " (?minutes@Time@@QEBAIXZ) referenced in function "void __cdecl runUnitTests(void)" (?runUnitTests@@YAXXZ)
+C:\Users\Vlad\source\repos\Time\x64\Debug\main.exe : fatal error LNK1120: 6 unresolved externals
